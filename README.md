@@ -8,6 +8,7 @@ In my free time, work on my personal projects, or learn new techology
 * [machlearn](https://github.com/mach-learn/machlearn) - An exterimental Machine learning library written in Rust language
 * [lang-api](https://github.com/jmishra01/lang-api) - One API for many LLM providers: a Rust library, command line tool, gateway and agent loop.
 * [pintaildb](https://github.com/pintaildb/pintaildb) - An analytical SQL database engine written in Rust
+* [mdresume](https://github.com/jmishra01/mdresume) - Create resume using Markdown file, written in the Python.
 
 ## About Me
 * **Location**: Bangalore, India
